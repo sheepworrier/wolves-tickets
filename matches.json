@@ -1,22 +1,6 @@
 {
- "updated": "2026-11-28T09:23:37.243226+00:00",
+ "updated": "2026-11-28T18:15:15.229957+00:00",
  "matches": [
-  {
-   "id": "20261128-lincoln-city",
-   "opponent": "Lincoln City",
-   "home": false,
-   "venue": "ProAmpac Stadium",
-   "competition": "EFL Championship",
-   "kickoff": "2026-11-28T12:30:00+00:00",
-   "members_on_sale": null,
-   "members_status": "no member sale",
-   "info_release": null,
-   "first_sale": null,
-   "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
-   "drive_minutes": 240,
-   "transit_minutes": 310,
-   "sales_pdf": "https://www.wolves.co.uk/media/k3ojgaf1/away-info-lincoln-city-v3.pdf"
-  },
   {
    "id": "20261205-southampton",
    "opponent": "Southampton",
@@ -94,7 +78,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 232,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
