@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:15:15.229957+00:00",
+ "updated": "2026-11-29T09:17:57.091618+00:00",
  "matches": [
   {
    "id": "20261205-southampton",
@@ -143,7 +143,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 210,
-   "transit_minutes": 328,
+   "transit_minutes": 279,
    "sales_pdf": null
   },
   {
