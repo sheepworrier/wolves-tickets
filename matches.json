@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:06:45.533186+00:00",
+ "updated": "2026-12-04T18:19:52.675266+00:00",
  "matches": [
   {
    "id": "20261205-southampton",
@@ -110,7 +110,7 @@
    "first_sale": "2026-12-11T09:00:00+00:00",
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "drive_minutes": 98,
-   "transit_minutes": 96,
+   "transit_minutes": 94,
    "sales_pdf": "https://www.wolves.co.uk/media/sbblghkz/away-info-millwall.pdf"
   },
   {
