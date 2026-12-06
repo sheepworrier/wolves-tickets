@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:18:00.269442+00:00",
+ "updated": "2026-12-06T09:21:23.362865+00:00",
  "matches": [
   {
    "id": "20261208-queens-park-rangers",
@@ -127,7 +127,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 210,
-   "transit_minutes": 279,
+   "transit_minutes": 273,
    "sales_pdf": null
   },
   {
