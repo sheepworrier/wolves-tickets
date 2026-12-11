@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:05:01.723277+00:00",
+ "updated": "2026-12-11T18:16:43.903315+00:00",
  "matches": [
   {
    "id": "20261212-millwall",
@@ -24,14 +24,14 @@
    "venue": "Carrow Road",
    "competition": "EFL Championship",
    "kickoff": "2026-12-19T15:00:00+00:00",
-   "members_on_sale": "2026-12-11T09:00:00+00:00",
-   "members_status": "on sale",
+   "members_on_sale": "2026-12-15T09:00:00+00:00",
+   "members_status": "scheduled",
    "info_release": null,
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "drive_minutes": 193,
    "transit_minutes": 231,
-   "sales_pdf": "https://www.wolves.co.uk/media/polgwygb/away-info-norwich-city.pdf"
+   "sales_pdf": "https://www.wolves.co.uk/media/r0rjrlmd/away-info-norwich-city-v2.pdf"
   },
   {
    "id": "20261226-swansea-city",
