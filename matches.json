@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:16:43.903315+00:00",
+ "updated": "2026-12-12T09:19:23.469207+00:00",
  "matches": [
   {
    "id": "20261212-millwall",
@@ -94,7 +94,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 217,
+   "transit_minutes": 215,
    "sales_pdf": null
   },
   {
@@ -143,7 +143,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 217,
+   "transit_minutes": 215,
    "sales_pdf": null
   },
   {
@@ -160,7 +160,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 84,
-   "transit_minutes": 110,
+   "transit_minutes": 112,
    "sales_pdf": null
   },
   {
@@ -210,7 +210,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 185,
-   "transit_minutes": 209,
+   "transit_minutes": 207,
    "sales_pdf": null
   },
   {
@@ -309,7 +309,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 239,
-   "transit_minutes": 301,
+   "transit_minutes": 312,
    "sales_pdf": null
   },
   {
@@ -425,7 +425,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 200,
-   "transit_minutes": 216,
+   "transit_minutes": 227,
    "sales_pdf": null
   }
  ]
