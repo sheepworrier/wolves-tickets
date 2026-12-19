@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-19T09:24:05.638630+00:00",
+ "updated": "2026-12-19T18:24:49.525120+00:00",
  "matches": [
-  {
-   "id": "20261219-norwich-city",
-   "opponent": "Norwich City",
-   "home": false,
-   "venue": "Carrow Road",
-   "competition": "EFL Championship",
-   "kickoff": "2026-12-19T15:00:00+00:00",
-   "members_on_sale": "2026-12-15T09:00:00+00:00",
-   "members_status": "on sale",
-   "info_release": null,
-   "first_sale": null,
-   "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
-   "drive_minutes": 193,
-   "transit_minutes": 231,
-   "sales_pdf": "https://www.wolves.co.uk/media/r0rjrlmd/away-info-norwich-city-v2.pdf"
-  },
   {
    "id": "20261226-swansea-city",
    "opponent": "Swansea City",
@@ -94,7 +78,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 810,
+   "transit_minutes": 232,
    "sales_pdf": null
   },
   {
