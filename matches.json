@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:09:33.314903+00:00",
+ "updated": "2026-12-19T09:24:05.638630+00:00",
  "matches": [
   {
    "id": "20261219-norwich-city",
@@ -94,7 +94,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 215,
+   "transit_minutes": 810,
    "sales_pdf": null
   },
   {
@@ -143,7 +143,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 215,
+   "transit_minutes": 810,
    "sales_pdf": null
   },
   {
@@ -160,7 +160,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 84,
-   "transit_minutes": 112,
+   "transit_minutes": 131,
    "sales_pdf": null
   },
   {
@@ -176,7 +176,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 218,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
@@ -210,7 +210,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 185,
-   "transit_minutes": 207,
+   "transit_minutes": 378,
    "sales_pdf": null
   },
   {
@@ -226,7 +226,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 218,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
@@ -259,7 +259,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 288,
-   "transit_minutes": 279,
+   "transit_minutes": 1026,
    "sales_pdf": null
   },
   {
@@ -275,7 +275,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 218,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
@@ -309,7 +309,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 239,
-   "transit_minutes": 312,
+   "transit_minutes": 316,
    "sales_pdf": null
   },
   {
@@ -325,7 +325,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 218,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
@@ -359,7 +359,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "source": "fixtures",
    "drive_minutes": 206,
-   "transit_minutes": 218,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
@@ -376,7 +376,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 230,
-   "transit_minutes": 223,
+   "transit_minutes": 449,
    "sales_pdf": null
   },
   {
@@ -408,7 +408,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 218,
+   "transit_minutes": 618,
    "sales_pdf": null
   },
   {
@@ -425,7 +425,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 200,
-   "transit_minutes": 227,
+   "transit_minutes": 867,
    "sales_pdf": null
   }
  ]
