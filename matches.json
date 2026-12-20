@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:24:49.525120+00:00",
+ "updated": "2026-12-20T09:16:02.264847+00:00",
  "matches": [
   {
    "id": "20261226-swansea-city",
@@ -95,7 +95,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 210,
-   "transit_minutes": 273,
+   "transit_minutes": 309,
    "sales_pdf": null
   },
   {
