@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-26T11:06:11.674356+00:00",
+ "updated": "2026-12-26T18:16:42.682345+00:00",
  "matches": [
-  {
-   "id": "20261226-swansea-city",
-   "opponent": "Swansea City",
-   "home": true,
-   "venue": "Molineux",
-   "competition": "EFL Championship",
-   "kickoff": "2026-12-26T15:00:00+00:00",
-   "members_on_sale": null,
-   "members_status": "TBC",
-   "info_release": null,
-   "first_sale": null,
-   "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
-   "drive_minutes": 206,
-   "transit_minutes": 618,
-   "sales_pdf": null
-  },
   {
    "id": "20261229-watford",
    "opponent": "Watford",
