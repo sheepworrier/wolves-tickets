@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:18:25.361316+00:00",
+ "updated": "2026-12-29T09:21:36.855481+00:00",
  "matches": [
   {
    "id": "20261229-watford",
@@ -260,7 +260,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 94,
-   "transit_minutes": 127,
+   "transit_minutes": 131,
    "sales_pdf": null
   },
   {
@@ -310,7 +310,7 @@
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
    "source": "fixtures",
    "drive_minutes": 77,
-   "transit_minutes": 97,
+   "transit_minutes": 100,
    "sales_pdf": null
   },
   {
@@ -360,7 +360,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 235,
+   "transit_minutes": 221,
    "sales_pdf": null
   },
   {
