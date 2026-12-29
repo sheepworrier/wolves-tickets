@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:21:36.855481+00:00",
+ "updated": "2026-12-29T18:22:15.975338+00:00",
  "matches": [
   {
    "id": "20261229-watford",
@@ -72,15 +72,14 @@
    "venue": "Cardiff City Stadium",
    "competition": "EFL Championship",
    "kickoff": "2027-01-24T12:00:00+00:00",
-   "members_on_sale": null,
-   "members_status": "TBC",
+   "members_on_sale": "2027-01-13T13:00:00+00:00",
+   "members_status": "scheduled",
    "info_release": null,
-   "first_sale": null,
+   "first_sale": "2027-01-04T09:00:00+00:00",
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
-   "source": "fixtures",
    "drive_minutes": 210,
    "transit_minutes": 279,
-   "sales_pdf": null
+   "sales_pdf": "https://www.wolves.co.uk/media/5rvnt3zk/away-info-cardiff-city.pdf"
   },
   {
    "id": "20270127-bristol-city",
