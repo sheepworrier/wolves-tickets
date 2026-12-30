@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-29T18:22:15.975338+00:00",
+ "updated": "2026-12-30T09:23:19.662080+00:00",
  "matches": [
-  {
-   "id": "20261229-watford",
-   "opponent": "Watford",
-   "home": false,
-   "venue": "Vicarage Road",
-   "competition": "EFL Championship",
-   "kickoff": "2026-12-29T19:45:00+00:00",
-   "members_on_sale": "2026-12-26T11:00:00+00:00",
-   "members_status": "on sale",
-   "info_release": null,
-   "first_sale": null,
-   "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
-   "drive_minutes": 102,
-   "transit_minutes": 163,
-   "sales_pdf": "https://www.wolves.co.uk/media/u21k3bbw/away-info-watford-v2.pdf"
-  },
   {
    "id": "20270101-millwall",
    "opponent": "Millwall",
@@ -94,7 +78,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 235,
+   "transit_minutes": 221,
    "sales_pdf": null
   },
   {
@@ -209,7 +193,7 @@
    "first_sale": null,
    "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=1&preFilterName=Home%20Matches",
    "drive_minutes": 206,
-   "transit_minutes": 235,
+   "transit_minutes": 221,
    "sales_pdf": null
   },
   {
