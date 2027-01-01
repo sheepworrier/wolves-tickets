@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-31T09:24:55.784931+00:00",
+ "updated": "2027-01-01T18:17:07.743453+00:00",
  "matches": [
-  {
-   "id": "20270101-millwall",
-   "opponent": "Millwall",
-   "home": false,
-   "venue": "The Den",
-   "competition": "EFL Championship",
-   "kickoff": "2027-01-01T12:30:00+00:00",
-   "members_on_sale": "2026-12-26T09:00:00+00:00",
-   "members_status": "on sale",
-   "info_release": null,
-   "first_sale": null,
-   "buy_url": "https://www.eticketing.co.uk/wolves/Events?preFilter=3&preFilterName=Away%20Matches",
-   "drive_minutes": 98,
-   "transit_minutes": 94,
-   "sales_pdf": "https://www.wolves.co.uk/media/u2tdg3cs/away-info-millwall-v2.pdf"
-  },
   {
    "id": "20270108-everton",
    "opponent": "Everton",
